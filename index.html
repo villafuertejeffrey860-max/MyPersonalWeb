@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SDIHS Website</title>
+
+<style>
+
+/* GENERAL */
+* {box-sizing: border-box;
+    margin: 0;
+    padding: 0;}
+
+body {font-family: "Times New Roman", serif;background: white;
+}
+
+/* PAGE WRAPPER */
+.page-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+header {
+    background: #292e70;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    border-radius:25px;}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+header h2 {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* NAVIGATION */
+.topnav {
+    background: #d6c000;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.topnav > li {
+    position: relative;
+}
+
+.topnav > li > a {
+    display: block;
+    padding: 14px 20px;
+    color: #704900;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.topnav > li > a:hover {
+    background: #b7a500;
+}
+
+/* DROPDOWN */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: #d6c000;
+    min-width: 250px;
+    max-height: 350px;
+    overflow-y: auto;
+    z-index: 10;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 12px 16px;
+    color: #704900;
+    text-decoration: none;
+}
+
+.dropdown-content a:hover {
+    background: lightgreen;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* MAIN CONTAINER (SIDE-BY-SIDE LAYOUT) */
+.container {
+    display: flex;
+    flex-direction: row;
+    background: white;
+}
+
+/* LEFT SIDEBAR */
+.sidebar {
+    width: 200px;
+    flex-shrink: 0;
+    padding: 20px 15px;
+    background: white;
+}
+
+.sidebar ul {
+    list-style: none;
+    background: #d6c000;
+}
+
+.sidebar li {
+    margin: 0;
+}
+
+.sidebar a {
+    display: block;
+    padding: 18px 20px;
+    color: #704900;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: #b7a500;
+    padding-left: 27px;
+}
+
+/* RIGHT CONTENT AREA */
+#content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px 30px;
+    background: white;
+    line-height: 1.8;
+}
+
+#content h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+#content p {
+    margin-bottom: 10px;
+}
+
+/* FOOTER (SITS NATURALLY BELOW CONTENT) */
+footer {
+    background: #292e70;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 16px;
+}
+
+/* MOBILE RESPONSIVE (KEEPS SIDE-BY-SIDE LAYOUT) */
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 25px 10px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    header h2 {
+        font-size: 16px;
+    }
+
+    .topnav > li > a {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+    .sidebar {
+        width: 140px;
+        padding: 15px 10px;
+    }
+
+    .sidebar a {
+        padding: 14px 12px;
+        font-size: 14px;
+    }
+
+    #content {
+        padding: 20px 15px;
+    }
+
+    #content h2 {
+        font-size: 24px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="page-wrapper">
+
+    <!-- HEADER -->
+    <header>
+
+       <img src="ga.jpg"style="width:250px;height:250px;">
+
+    <h1>ICT10-2026-2027</h1>
+
+    <h2>Jeffrey V. Reformado</h2>
+
+    <h4>Santo Domingo Integrated High School</h4>
+        <p>
+            Batang Santo likas na mabait, matalino, at aktibo!
+        </p>
+
+    </header>
+
+    <!-- TOP NAVIGATION -->
+    <ul class="topnav">
+
+        <li>
+            <a href="https://depedsantarosa.ph/" target="_blank">
+                Home
+            </a>
+        </li>
+
+        <li class="dropdown">
+            <a href="javascript:void(0)" class="dropbtn">
+                Term 1
+            </a>
+
+            <div class="dropdown-content">
+             <img src="4.png"width="250" height="250">
+<img src="30.png"width="250" height="250">
+<img src="34.png"width="250" height="250">  
+                
+            </div>
+        </li>
+
+        <li class="dropdown">
+            <a href="javascript:void(0)" class="dropbtn">
+                Term 2
+            </a>
+
+            <div class="dropdown-content">
+                <a href="http://127.0.0.1:29664/main/0/storage/emulated/0/PICS%20FROM%20THE%20SAME%20FOLDER/corevalues.html">Activity 1 - Working with Elements</a>
+                <a href="http://127.0.0.1:29664/main/0/storage/emulated/0/PICS%20FROM%20THE%20SAME%20FOLDER/corevalues2.html">Activity 2 - Working with Attributes</a>
+                <a href="http://127.0.0.1:29664/main/0/storage/emulated/0/PICS%20FROM%20THE%20SAME%20FOLDER/workingimage1.html">Activity 3 - Images</a>
+                <a href="http://127.0.0.1:29664/main/0/storage/emulated/0/PICS%20FROM%20THE%20SAME%20FOLDER/workingimage1.html">Activity 4 - Pictures</a>
+                <a href="http://127.0.0.1:29664/main/0/storage/emulated/0/PICS%20FROM%20THE%20SAME%20FOLDER/border.html">Activity 5 - Borders</a>
+                <a href="http://127.0.0.1:29664/main/0/storage/emulated/0/PICS%20FROM%20THE%20SAME%20FOLDER/workingwithlinks5.html">Activity 6 - Links</a>
+                <a href="http://127.0.0.1:29664/main/0/storage/emulated/0/PICS%20FROM%20THE%20SAME%20FOLDER/button.html">Activity 7 - Buttons</a>
+                <a href="http://127.0.0.1:29664/main/0/storage/emulated/0/PICS%20FROM%20THE%20SAME%20FOLDER/list.html">Activity 8 - List</a>
+                <a href="http://127.0.0.1:29664/main/0/storage/emulated/0/PICS%20FROM%20THE%20SAME%20FOLDER/table.html">Activity 9 - Table</a>
+                <a href="http://127.0.0.1:29664/main/0/storage/emulated/0/allignmentanimation.html">Activity 10 - Alignment</a>
+                
+
+<a href="#">Activity 11 - Animation</a>
+                <a href="http://127.0.0.1:29664/main/0/storage/emulated/0/PICS%20FROM%20THE%20SAME%20FOLDER/Transition.html">Activity 12 - Transition</a>
+            </div>
+        </li>
+
+        <li class="dropdown">
+            <a href="javascript:void(0)" class="dropbtn">
+                Term 3
+            </a>
+
+            <div class="dropdown-content">
+                <a href="#">Good bye ICT</a>
+            </div>
+        </li>
+
+        <li class="dropdown">
+            <a href="javascript:void(0)" class="dropbtn">
+                About
+            </a>
+
+            <div class="dropdown-content">
+                <a href="http://127.0.0.1:29664/main/0/storage/emulated/0/about%20me.html">About Me</a>
+            </div>
+        </li>
+
+    </ul>
+
+    <!-- SIDEBAR (LEFT) AND CONTENT (RIGHT) -->
+    <div class="container">
+
+        <nav class="sidebar">
+
+            <ul>
+
+                <li>
+                    <a onclick="loadContent('mission')">
+                        Mission
+                    </a>
+                </li>
+
+                <li>
+                    <a onclick="loadContent('info1')">
+                        Vision
+                    </a>
+                </li>
+
+                <li>
+                    <a onclick="loadContent('info2')">
+                        Core Values
+                    </a>
+                </li>
+
+                <li>
+                    <a onclick="loadContent('info3')">
+                        Philosophy
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <main id="content">
+
+            <h2>Welcome SDIHS!</h2>
+
+            <p>
+                Batang Santo likas na mabait, matalino,
+                at aktibo!
+            </p>
+
+            <p>
+                School for talented students.
+            </p>
+
+            <p>
+                10 - Makiling
+            </p>
+
+        </main>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+
+<p>&copy; SDIHS - Grade 10 - Makiling</p>
+<p>&copy; Jeffrey V. Reformado </p>
+
+    </footer>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script>
+
+function loadContent(section) {
+
+    const content = document.getElementById("content");
+
+    if (section === "mission") {
+
+        content.innerHTML = `
+            <h2>School Profile</h2>
+            <h3>Mission</h3>
+
+            <p>mission
+
+To protect and promote the right of every Filipino to quality, equitable, culture-based, and complete basic education where:
+
+Students learninachild-friendly, gendersensitive, safe and motivating environment.
+
+Teachers facilitate learning and constantly nurture every learner.
+
+Administrators and staff,as stewards of the institution, ensureanenablingandsupportive environment foreffective learning
+to happen.
+
+Family, community and other stakeholders areactively engaged and share responsibility for developing lifelong learners.</p>
+ `;
+
+ }
+
+    else if (section === "info1") {
+
+        content.innerHTML = `
+            <h2>Vision</h2>
+
+            <p>Vision
+
+We dream of Filipinos who passionately love their country
+
+and whose competencies and values
+
+enable them to realize their full potential
+
+and contribute meaningfully to building the nation.
+
+As a learner-centered public institution,
+
+the Department of Education continuously improves itself to better service its stakeholders.
+ 
+            </p>
+        `;
+
+    }
+
+    else if (section === "info2") {
+
+        content.innerHTML = `
+            <h2>Core Values</h2>
+
+            <p>
+            MAKA-DIYOS
+            <br><br>
+            MAKATAO
+            <br><br>
+            MAKAKALIKASAN
+            <br><br>
+            MAKABANSA
+            </p>
+        `;
+
+    }
+
+    else if (section === "info3") {
+
+        content.innerHTML = `
+            <h2>Philosophy</h2>
+
+            <p>The philosophies shape the principles that guide teaching and learning in the Philippines' education system
+Perennialism
+Progressivism
+Reconstructionism
+Existentialism
+Pragmatism
+Rationalism
+Utilitarianism
+Empiricism
+            </p>
+        `;
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
+
